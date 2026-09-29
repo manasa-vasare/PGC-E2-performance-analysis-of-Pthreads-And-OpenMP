@@ -1,0 +1,1 @@
+./src/sequential/sequential_program\n./src/pthreads/pthread_perf\n./src/openmp/omp_perf\n
