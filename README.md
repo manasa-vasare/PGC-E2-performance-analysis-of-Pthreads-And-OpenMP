@@ -351,21 +351,21 @@ Wall-clock time is measured using `clock_gettime(CLOCK_MONOTONIC, ...)`.
 
 ## Sequential baseline
 
-The measured five-run average was:
+The measured execution time was:
 
 ```text
-1.353219 seconds
+1.385656 seconds
 ```
 
 ## Measured execution times
 
 | Threads | Pthreads (s) | OpenMP (s) |
 |---:|---:|---:|
-| 1 | 1.348142 | 1.409294 |
-| 2 | 0.680737 | 0.715560 |
-| 4 | 0.358872 | 0.360803 |
-| 6 | 0.241345 | 0.241608 |
-| 16 | 0.144812 | 0.140692 |
+| 1 | 1.370635 | 1.365853 |
+| 2 | 0.716545 | 0.717964 |
+| 4 | 0.358445 | 0.358842 |
+| 6 | 0.241560 | 0.241392 |
+| 16 | 0.143211 | 0.140732 |
 
 ## Speedup
 
@@ -378,7 +378,7 @@ Speedup = Sequential Time / Parallel Time
 For 16 OpenMP threads:
 
 ```text
-1.353219 / 0.140692 ≈ 9.62×
+1.385656 / 0.140732 ≈ 9.85×
 ```
 
 ## Efficiency
@@ -392,18 +392,18 @@ Efficiency = (Speedup / Number of Threads) × 100
 For 16 OpenMP threads:
 
 ```text
-(9.618 / 16) × 100 ≈ 60.1%
+(9.846 / 16) × 100 ≈ 61.5%
 ```
 
 ## Performance results
 
 | Threads | Pthreads Speedup | OpenMP Speedup | Pthreads Efficiency | OpenMP Efficiency |
 |---:|---:|---:|---:|---:|
-| 1 | 1.004× | 0.960× | 100.38% | 96.02% |
-| 2 | 1.988× | 1.891× | 99.39% | 94.56% |
-| 4 | 3.771× | 3.751× | 94.27% | 93.76% |
-| 6 | 5.607× | 5.601× | 93.45% | 93.35% |
-| 16 | 9.345× | 9.618× | 58.40% | 60.11% |
+| 1 | 1.011× | 1.014× | 101.10% | 101.45% |
+| 2 | 1.934× | 1.930× | 96.69% | 96.50% |
+| 4 | 3.866× | 3.861× | 96.64% | 96.54% |
+| 6 | 5.736× | 5.740× | 95.60% | 95.67% |
+| 16 | 9.676× | 9.846× | 60.47% | 61.54% |
 
 ## Graphs
 
