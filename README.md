@@ -37,44 +37,6 @@ The implementation progresses from a single thread to multiple threads, shared-d
 - Parallel efficiency
 - Execution-time, speedup, and efficiency graphs
 
-## Repository structure
-
-```text
-parallel-programming-pthreads-openmp/
-├── README.md
-├── Makefile
-├── .gitignore
-├── docs/
-│   ├── Multithreaded_Pthreads_OpenMP_Experiment_Final.docx
-│   └── Multithreaded_Pthreads_OpenMP_Experiment_Final.pdf
-├── src/
-│   ├── sequential/
-│   │   └── sequential.c
-│   ├── pthreads/
-│   │   ├── thread1.c
-│   │   ├── thread2.c
-│   │   ├── thread_sum.c
-│   │   ├── race.c
-│   │   ├── mutex.c
-│   │   └── pthread_perf.c
-│   └── openmp/
-│       ├── omp1.c
-│       ├── omp_sum.c
-│       ├── omp_race.c
-│       ├── omp_critical.c
-│       ├── omp_barrier.c
-│       └── omp_perf.c
-├── results/
-│   ├── README.md
-│   ├── performance_results.csv
-│   └── plots/
-│       ├── execution_time_vs_threads.png
-│       ├── speedup_vs_threads.png
-│       └── efficiency_vs_threads.png
-└── scripts/
-    └── benchmark-commands.txt
-```
-
 ## Requirements
 
 - Windows with WSL Ubuntu, or another Linux environment
@@ -472,4 +434,44 @@ OpenMP benchmark
 Speedup and efficiency
       ↓
 Performance graphs
+```
+
+---
+
+## Repository structure
+
+```text
+parallel-programming-pthreads-openmp/
+├── README.md
+├── Makefile
+├── .gitignore
+├── docs/
+│   ├── Multithreaded_Pthreads_OpenMP_Experiment_Final.docx
+│   └── Multithreaded_Pthreads_OpenMP_Experiment_Final.pdf
+├── src/
+│   ├── sequential/
+│   │   └── sequential.c
+│   ├── pthreads/
+│   │   ├── thread1.c
+│   │   ├── thread2.c
+│   │   ├── thread_sum.c
+│   │   ├── race.c
+│   │   ├── mutex.c
+│   │   └── pthread_perf.c
+│   └── openmp/
+│       ├── omp1.c
+│       ├── omp_sum.c
+│       ├── omp_race.c
+│       ├── omp_critical.c
+│       ├── omp_barrier.c
+│       └── omp_perf.c
+├── results/
+│   ├── README.md
+│   ├── performance_results.csv
+│   └── plots/
+│       ├── execution_time_vs_threads.png
+│       ├── speedup_vs_threads.png
+│       └── efficiency_vs_threads.png
+└── scripts/
+    └── benchmark-commands.txt
 ```
